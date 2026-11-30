@@ -1,0 +1,4 @@
+Member name: John
+ID:Gym0001
+Join Date: 11-11-2026
+Fee: 500
